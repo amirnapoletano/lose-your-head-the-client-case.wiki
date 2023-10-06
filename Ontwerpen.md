@@ -14,5 +14,13 @@ Dan heb ik het zelf weer aangepast op basis van de feeback van mijn teamgenoot n
 
 <img width="720" alt="image" src="https://github.com/amirnapoletano/lose-your-head-the-client-case/assets/81859699/09fd3969-4fbf-4085-8773-95df8aeab749">
 
+De laatse design aangepast op basis dit feedback 
+<img width="1421" alt="image" src="https://github.com/amirnapoletano/lose-your-head-the-client-case/assets/81859699/4314681f-c863-4c38-a165-ff2a25cc5a74">
+
+
+<img width="1536" alt="image" src="https://github.com/amirnapoletano/lose-your-head-the-client-case/assets/81859699/882cb587-f911-4e7c-8800-a009cda14e26">
+
+
+
 
 
