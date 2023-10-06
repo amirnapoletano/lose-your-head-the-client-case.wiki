@@ -10,7 +10,7 @@ Dan heb ik feedback gekregen tijdens de design-review dit ontworpen
 
 <img width="691" alt="image" src="https://github.com/amirnapoletano/lose-your-head-the-client-case/assets/81859699/e3ea4c0e-bdac-4fec-9c5a-37387b2f3ce4">
 
-Dan heb ik het zelf weer aangepast naar de definitive design
+Dan heb ik het zelf weer aangepast op basis van de feeback van mijn teamgenoot naar de definitive design
 
 <img width="720" alt="image" src="https://github.com/amirnapoletano/lose-your-head-the-client-case/assets/81859699/09fd3969-4fbf-4085-8773-95df8aeab749">
 
