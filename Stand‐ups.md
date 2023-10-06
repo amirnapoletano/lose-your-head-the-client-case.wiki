@@ -1,6 +1,6 @@
 # Stand ups 
 
-(https://github.com/Demivdm/Platform-Grote-Themas/wiki/Stand%E2%80%90ups#stand-ups)
+
 Ons groepje houdt op maandag, woensdag, vrijdag. Op deze dagen beantwoorden we drie verschillende vragen, en deze worden hier samengevat.
 
 [27 september 2023](https://github.com/Demivdm/Platform-Grote-Themas/wiki/Stand%E2%80%90ups#27-september-2023)
