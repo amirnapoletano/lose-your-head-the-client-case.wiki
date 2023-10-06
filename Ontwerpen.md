@@ -3,6 +3,11 @@ Ik heb eerst dit design ontworpen voor de upload formulier
 
 Op basis van de feedback van de opdrachtgever heb ik het aangepast naar dit design:
 
+Feedback van Irene:
+
+<img width="327" alt="image" src="https://github.com/amirnapoletano/lose-your-head-the-client-case/assets/81859699/353c4258-c3eb-42a4-92d4-8458c15875ed">
+
+
 <img width="694" alt="image" src="https://github.com/amirnapoletano/lose-your-head-the-client-case/assets/81859699/22f4f08a-b3f8-4bad-809e-253ab379006c">
 
 
