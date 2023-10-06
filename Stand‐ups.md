@@ -3,7 +3,6 @@
 
 Ons groepje houdt op maandag, woensdag, vrijdag. Op deze dagen beantwoorden we drie verschillende vragen, en deze worden hier samengevat.
 
-[27 september 2023](https://github.com/Demivdm/Platform-Grote-Themas/wiki/Stand%E2%80%90ups#27-september-2023)
 Wat heb je gister gedaan?
 Amir: Amir heeft de code omgeving opgezet in Svelte, daarnaast heeft hij de debriefing gecheckt voor deze naar de opdrachtgever ging.
 
