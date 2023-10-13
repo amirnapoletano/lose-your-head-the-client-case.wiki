@@ -3,6 +3,10 @@
 Voor analyseren zijn we begonnen met een briefing van de opdrachtgever. Tijdens deze briefing hebben Amir en Demi aantekeningen(LINK NAAR AANTEKENINGEN) gemaakt om later in de debriefing te verwerken.
 wat wilt de opdrachtgever?
 
+## Vragen en antwoorden tijdens de briefieng
+
+Wat wilt de opdrachtgever? 
+
 CMD wil een pagina waarop docenten ook zelf werkvormen kunnen uploaden (eventueel met een login systeem) om het doodbloeden van de website te voorkomen.
 
 wat staat nu op de bestaande website?
