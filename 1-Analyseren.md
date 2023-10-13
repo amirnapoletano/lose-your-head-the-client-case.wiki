@@ -1,7 +1,35 @@
 # Analyseren
 
 Voor analyseren zijn we begonnen met een briefing van de opdrachtgever. Tijdens deze briefing hebben Amir en Demi aantekeningen(LINK NAAR AANTEKENINGEN) gemaakt om later in de debriefing te verwerken.
+wat wilt de opdrachtgever?
 
+CMD wil een pagina waarop docenten ook zelf werkvormen kunnen uploaden (eventueel met een login systeem) om het doodbloeden van de website te voorkomen.
+
+wat staat nu op de bestaande website?
+
+Op het moment is er een statische pagina waar een paar werkvormen op staan.
+
+wat is de uitdaging van de opdracht?
+
+De uitdaging van de pagina is dat het op het moment niet veel wordt gebruikt. Dit komt voornamelijk omdat er weinig video’s op staan en niemand er nieuwe video’s bij kunnen plaatsen. Om de website weer nieuw leven in te blazen, is er aan ons gevraagd of we een functie kunnen toevoegen zodat docenten ook zelf werkvormen kunnen uploaden
+
+wat is de aanleiding van het project?
+
+De aanleiding van dit project is dat er binnen de opleiding al aandacht wordt besteed aan Duurzaamheid, Diversiteit en Digitalisering (oftewel de 3D’s). Veel docenten willen aan de slag met de 3D’s in hun onderwijs, maar zijn nog opzoek naar een manier om die “moeilijke” thema’s bespreekbaar en toepasbaar te maken in lessen en tijdens projecten.
+
+wanneer is de oplevering?
+
+Op 23 december leveren wij een toegankelijke pagina op waarop docenten werkvormen kunnen bekijken. Daarnaast kunnen ze via de zoekbalk ook werkvormen vinden. Verder kunnen docenten zelf werkvormen met een beschrijving erbij uploaden. De pagina wordt simpel en overzichtelijk zodat de gebruiker snel kan vinden waar diegene naar opzoek is. Voor het design houden we de huisstijl van de HvA aan.
+
+wie is de doelgroep?
+
+de doelgroep van dit platform zijn voornamelijk docenten van HvA (en eventueel docenten van andere scholen). Docenten krijgen via de website concrete inspiratie om moeilijke thema’s in hun lessen en projecten te verwerken.
+
+wat zijn de afspraken?
+
+- 23 december wordt het platform opgeleverd
+- Er wordt gecommuniceerd via teams
+- 12 oktober 2023 10.00 op locatie bij CMD de eerste oplevering.
 ## Debriefing
 
 **Belangrijke informatie**
